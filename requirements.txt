@@ -1,0 +1,21 @@
+# Data Analysis
+pandas
+numpy
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Data Collection
+requests
+python-dotenv
+
+# Experiment
+jupyter
+
+# Testing
+pytest
+
+# Excel
+openpyxl
